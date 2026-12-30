@@ -1,6 +1,6 @@
 title: Labsecurity Framework
 description: Labsecurity is a pentesting framework that brings together tools and allows users to create, manage, and run hacking scripts from a single platform, facilitating the automation of cybersecurity testing.
-show_downloads: true
+show_downloads: false
 remote_theme: pages-themes/hacker@v0.2.0
 plugins:
 - jekyll-remote-theme 
