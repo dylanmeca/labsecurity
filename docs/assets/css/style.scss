@@ -256,10 +256,12 @@ header h2 {
     background: var(--color-accent);
 }
 
-@supports not selector(::-webkit-scrollbar) {
+/* Firefox */
+
+@supports (-moz-appearance: none) {
     * {
         scrollbar-width: thin;
-        scrollbar-color: 
+        scrollbar-color:
             var(--color-muted)
             var(--color-background);
     }
