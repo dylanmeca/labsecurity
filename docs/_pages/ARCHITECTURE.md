@@ -3,7 +3,7 @@ title: Architecture
 date: "2026-11-14"
 ---
 
-# Labsecurity 2.0 Architecture
+# Architecture
 
 ```text
 Terminal
