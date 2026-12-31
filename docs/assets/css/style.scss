@@ -25,3 +25,24 @@ header h2 {
     color: #b0b0b0;
     line-height: 1.6;
 }
+
+header {
+    position: relative;
+    overflow: hidden;
+    background: transparent;
+}
+
+#matrix {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.08;
+    pointer-events: none;
+    z-index: 0;
+}
+
+header .container {
+    position: relative;
+    z-index: 1;
+}
