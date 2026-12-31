@@ -120,3 +120,32 @@ header h1::before {
 #main_content li {
     margin-bottom: 6px;
 }
+
+#navigation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+#navigation a {
+    color: #a8afbd;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+#navigation a:hover {
+    color: #b5e853;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
