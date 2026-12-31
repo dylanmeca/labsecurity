@@ -10,8 +10,10 @@ plugins:
 - jekyll-remote-theme 
 - jekyll-sitemap
 
-include:
-  - _pages
+collections:
+  pages:
+    output: true
+    permalink: /:path.html
 
 defaults:
   - scope:
