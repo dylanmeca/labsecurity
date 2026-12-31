@@ -1,5 +1,5 @@
 title: Labsecurity Framework
-description:  An open-source, modular framework for ethical hacking and security research.
+description:  An open-source, modular framework for ethical hacking, developed in Python 3.10.
 show_downloads: false
 support_url: https://www.paypal.com/donate/?hosted_button_id=G4FEJFUYGJD4G
 remote_theme: pages-themes/hacker@v0.2.0
