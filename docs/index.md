@@ -37,5 +37,3 @@ Labsecurity grows with the support of its community. We welcome everyone to cont
 We also want to thank everyone who contributed to the project:
 
 [![Contributors](https://contrib.rocks/image?repo=dylanmeca/labsecurity)](https://github.com/dylanmeca/labsecurity/graphs/contributors)
-
-## Test Navigation
