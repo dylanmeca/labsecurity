@@ -60,6 +60,26 @@ header h1::before {
     width: 42px;
     height: 42px;
     flex-shrink: 0;
-    background: url("{{ '/logo.png' | relative_url }}")
+    background: url("{{ '/assets/images/logo.png' | relative_url }}")
                 center / contain no-repeat;
+}
+
+#docs-more {
+    background: none;
+    border: none;
+    color: #b5e853;
+    font: inherit;
+    cursor: pointer;
+    padding: 4px 0;
+    text-align: right;
+    width: 100%;
+}
+
+#docs-more:hover {
+    color: #ffffff;
+}
+
+#docs-list li[hidden],
+#docs-more[hidden] {
+    display: none;
 }
