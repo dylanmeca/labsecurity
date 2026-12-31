@@ -385,4 +385,4 @@ Try these checks on the complete version before sharing it. Start with `use auxi
 | The module appears, but `greet` fails or is missing from `show commands`. | Check the `commands` list, the function name and both parameters. Check `plugins` for a reserved or duplicate command name. |
 | An older version still runs. | Check the location in `info`. Save the right copy and enter `reload`. If you changed a default value, try `unset` too. |
 
-To follow the steps inside the console, see [Labsecurity architecture](https://dylanmeca.github.io/labsecurity/_pages/ARCHITECTURE.html).
+To follow the steps inside the console, see [Labsecurity architecture](https://dylanmeca.github.io/labsecurity/ARCHITECTURE.html).
