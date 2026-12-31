@@ -1,0 +1,48 @@
+{% assign docs = site.pages
+    | where: "is_doc", true
+    | sort: "date"
+    | reverse %}
+
+<ul id="docs-list">
+    {% for doc in docs %}
+    <li>
+        <a href="{{ doc.url | relative_url }}">
+            {{ doc.title | default: doc.name | escape }}
+        </a>
+    </li>
+    {% endfor %}
+</ul>
+
+{% if docs.size > 4 %}
+<button id="docs-more"
+        type="button"
+        aria-label="Show more documents"
+        aria-controls="docs-list"
+        hidden>
+    &gt;--
+</button>
+
+<script>
+(() => {
+    const items = document.querySelectorAll("#docs-list li");
+    const button = document.getElementById("docs-more");
+
+    let visible = 4;
+
+    function update() {
+        items.forEach((item, index) => {
+            item.hidden = index >= visible;
+        });
+
+        button.hidden = visible >= items.length;
+    }
+
+    button.addEventListener("click", () => {
+        visible += 4;
+        update();
+    });
+
+    update();
+})();
+</script>
+{% endif %}
