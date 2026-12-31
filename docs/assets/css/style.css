@@ -14,3 +14,17 @@ header {
 header h2 {
     color: #a8afbd;
 }
+
+.container {
+    width: 90%;
+    max-width: 850px;
+}
+
+header h1 {
+    margin-left: 0;
+}
+
+header h2 {
+    color: #b0b0b0;
+    line-height: 1.6;
+}
