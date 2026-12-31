@@ -8,23 +8,6 @@ Labsecurity is a pentesting framework that brings together tools and allows user
      src="{{ '/assets/images/presentation.png' | relative_url }}"
      alt="Labsecurity Framework">
 
-## Features
-- Modular and extensible architecture.
-- Interactive command-line interface.
-- Dynamic plugin management.
-- Security testing and automation.
-- Custom security tool development.
-- Lightweight and easy to use.
-- Open-source and community-driven.
-
-## Getting Started
-```bash
-git clone https://github.com/dylanmeca/labsecurity.git
-cd labsecurity
-python -m pip install -r requirements.txt
-python labsecurity.py
-```
-
 ## Docs
 
 {% include docs.html %}
