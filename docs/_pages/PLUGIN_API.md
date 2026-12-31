@@ -3,7 +3,7 @@ title: Plugin API
 date: "2026-11-14"
 ---
 
-# Labsecurity 2.0 Plugin API
+# Plugin API
 
 ## Minimum Contract
 
