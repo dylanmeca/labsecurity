@@ -1,3 +1,20 @@
 <link rel="icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">
 <script src="{{ '/assets/js/matrix.js' | relative_url }}"
         defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const downloads = document.querySelector("#downloads");
+
+    if (!downloads) return;
+
+    const button = document.createElement("a");
+
+    button.href = "{{ site.support_url }}";
+    button.className = "btn btn-support";
+    button.textContent = "♥ Support the Project";
+    button.target = "_blank";
+    button.rel = "noopener noreferrer";
+
+    downloads.appendChild(button);
+});
+</script>
