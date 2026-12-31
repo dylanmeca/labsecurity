@@ -1,7 +1,5 @@
 ---
 layout: default
-seo:
-  title: Labsecurity Framework | Ethical Hacking
 ---
 
 Labsecurity is a pentesting framework that brings together tools and allows users to create, manage, and run hacking scripts from a single platform, facilitating the automation of cybersecurity testing.
