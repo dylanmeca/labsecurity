@@ -285,3 +285,39 @@ header h2 {
         scroll-behavior: auto;
     }
 }
+
+/* ========================================
+   Error Page
+   ======================================== */
+
+.error-page {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.error-page h1 {
+    color: var(--color-accent);
+    font-size: 80px;
+    line-height: 1;
+    margin: 0 0 24px;
+}
+
+.error-page h3 {
+    color: var(--color-text);
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.error-page p {
+    color: var(--color-secondary);
+    margin-bottom: 24px;
+}
+
+.error-page a {
+    color: var(--color-link);
+    transition: color 0.2s ease;
+}
+
+.error-page a:hover {
+    color: var(--color-accent);
+}
