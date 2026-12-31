@@ -6,7 +6,7 @@ layout: default
      src="{{ '/assets/images/presentation.png' | relative_url }}"
      alt="Labsecurity Framework">
 
-## Docs
+## Documentation
 
 {% include docs.html %}
 
