@@ -18,3 +18,23 @@ document.addEventListener("DOMContentLoaded", () => {
     downloads.appendChild(button);
 });
 </script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const github = document.querySelector("#downloads .btn-github");
+
+    if (!github) return;
+
+    const link = document.createElement("a");
+
+    link.href = "{{ site.github.repository_url }}/stargazers";
+    link.className = "github-stars";
+
+    const image = document.createElement("img");
+
+    image.src = "https://img.shields.io/github/stars/{{ site.github.repository_nwo }}?style=flat&label=Stars&labelColor=151515&color=30382a";
+    image.alt = "GitHub Stars";
+
+    link.appendChild(image);
+    github.after(link);
+});
+</script>
