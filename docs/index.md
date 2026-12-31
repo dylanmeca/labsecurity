@@ -11,8 +11,8 @@ layout: default
 {% include docs.html %}
 
 ## Contribution
-Labsecurity grows with the support of its community. We welcome everyone to contribute, whether by opening an issue, suggesting improvements, or submitting a pull request.
+Contributions to Labsecurity are always welcome. Feel free to open an issue, suggest improvements, or submit a pull request.
 
-We also want to thank everyone who contributed to the project:
+We also want to thank everyone who has contributed to the project:
 
 [![Contributors](https://contrib.rocks/image?repo=dylanmeca/labsecurity)](https://github.com/dylanmeca/labsecurity/graphs/contributors)
