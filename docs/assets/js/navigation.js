@@ -5,9 +5,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const downloads = document.querySelector("#downloads");
     const content = document.querySelector("#main_content");
 
-    if (!downloads || !content) return;
+    if (!downloads) return;
 
-    const headings = content.querySelectorAll("h2[id]");
+    const headings = content
+        ? content.querySelectorAll("h2[id]")
+        : [];
+
+    document.getElementById("navigation")?.remove();
 
     const navigation = document.createElement("nav");
 
