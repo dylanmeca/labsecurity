@@ -149,3 +149,27 @@ html {
         scroll-behavior: auto;
     }
 }
+
+#main_content .framework-preview {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    margin: 32px auto;
+    border: 1px solid rgba(181, 232, 83, 0.15);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    transition: border-color 0.3s ease;
+}
+
+#main_content .framework-preview:hover {
+    border-color: rgba(181, 232, 83, 0.45);
+}
+
+@media (max-width: 600px) {
+    #main_content .framework-preview {
+        margin: 20px auto;
+        border-radius: 4px;
+    }
+}
