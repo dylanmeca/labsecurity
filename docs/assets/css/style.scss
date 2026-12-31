@@ -173,3 +173,43 @@ html {
         border-radius: 4px;
     }
 }
+
+/* Text selection */
+
+::selection {
+    background: #b5e853;
+    color: #00061a;
+}
+
+/* Scrollbar — Chrome, Edge and Safari */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #00061a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #30382a;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b5e853;
+}
+
+::-webkit-scrollbar-corner {
+    background: #00061a;
+}
+
+/* Scrollbar — Firefox */
+
+@supports not selector(::-webkit-scrollbar) {
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: #30382a #00061a;
+    }
+}
