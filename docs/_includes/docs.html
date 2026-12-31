@@ -1,7 +1,5 @@
-{% assign docs = site.pages
-    | where: "is_doc", true
-    | sort: "date"
-    | reverse %}
+{% assign collection = site.collections | where: "label", "pages" | first %}
+{% assign docs = collection.docs | sort: "date" | reverse %}
 
 <ul id="docs-list">
     {% for doc in docs %}
