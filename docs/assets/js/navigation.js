@@ -9,8 +9,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const headings = content.querySelectorAll("h2[id]");
 
-    if (!headings.length) return;
-
     const navigation = document.createElement("nav");
 
     navigation.id = "navigation";
