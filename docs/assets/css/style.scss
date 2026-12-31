@@ -83,3 +83,12 @@ header h1::before {
 #docs-more[hidden] {
     display: none;
 }
+
+.btn-support {
+    margin-left: 8px;
+}
+
+.btn-support:hover {
+    color: #b5e853;
+    border-color: #b5e853;
+}
