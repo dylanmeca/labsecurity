@@ -213,3 +213,21 @@ html {
         scrollbar-color: #30382a #00061a;
     }
 }
+
+#main_content {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+#main_content pre {
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+#main_content img {
+    max-width: 100%;
+    height: auto;
+}
