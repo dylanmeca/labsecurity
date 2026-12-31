@@ -25,6 +25,10 @@ python -m pip install -r requirements.txt
 python labsecurity.py
 ```
 
+## Docs
+
+{% include docs.html %}
+
 ## Contribution
 Labsecurity grows with the support of its community. We welcome everyone to contribute, whether by opening an issue, suggesting improvements, or submitting a pull request.
 
