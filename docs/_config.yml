@@ -4,3 +4,14 @@ show_downloads: false
 remote_theme: pages-themes/hacker@v0.2.0
 plugins:
 - jekyll-remote-theme 
+
+include:
+  - _pages
+
+defaults:
+  - scope:
+      path: "_pages"
+    values:
+      layout: default
+      is_doc: true
+      date: "1970-01-01"
