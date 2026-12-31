@@ -1,0 +1,16 @@
+---
+---
+
+@import 'jekyll-theme-hacker';
+
+body {
+    background: #00061A;
+}
+
+header {
+    background: transparent;
+}
+
+header h2 {
+    color: #a8afbd;
+}
