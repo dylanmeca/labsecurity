@@ -46,3 +46,20 @@ header .container {
     position: relative;
     z-index: 1;
 }
+
+header h1 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 0;
+}
+
+header h1::before {
+    content: "";
+    display: inline-block;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background: url("{{ '/logo.png' | relative_url }}")
+                center / contain no-repeat;
+}
