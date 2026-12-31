@@ -1,18 +1,15 @@
 ---
 ---
 
-@import 'jekyll-theme-hacker';
+@import "jekyll-theme-hacker";
 
-body {
-    background: #00061A;
+html, body {
+    background-color: #00061A;
+    background-image: none;
 }
 
 header {
     background: transparent;
-}
-
-header h2 {
-    color: #a8afbd;
 }
 
 .container {
