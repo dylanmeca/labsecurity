@@ -3,13 +3,37 @@
 
 @import "jekyll-theme-hacker";
 
-html, body {
-    background-color: #00061A;
-    background-image: none;
+/* ========================================
+   Color Palette
+   ======================================== */
+
+:root {
+    --color-background: #00061a;
+    --color-accent: #b5e853;
+    --color-text: #eaeaea;
+    --color-secondary: #a8afbd;
+    --color-description: #b0b0b0;
+    --color-link: #63c0f5;
+    --color-muted: #30382a;
+    --color-white: #ffffff;
+
+    --color-border: rgba(181, 232, 83, 0.15);
+    --color-border-hover: rgba(181, 232, 83, 0.45);
+    --color-shadow: rgba(0, 0, 0, 0.3);
 }
 
-header {
-    background: transparent;
+/* ========================================
+   Global Styles
+   ======================================== */
+
+html, body {
+    background-color: var(--color-background);
+    background-image: none;
+    color: var(--color-text);
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 .container {
@@ -17,29 +41,23 @@ header {
     max-width: 850px;
 }
 
-header h1 {
-    margin-left: 0;
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-accent);
 }
 
-header h2 {
-    color: #b0b0b0;
-    line-height: 1.6;
+a {
+    color: var(--color-link);
 }
+
+/* ========================================
+   Header
+   ======================================== */
 
 header {
     position: relative;
     overflow: hidden;
     background: transparent;
-}
-
-#matrix {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    opacity: 0.12;
-    pointer-events: none;
-    z-index: 0;
+    border-bottom-color: var(--color-accent);
 }
 
 header .container {
@@ -64,34 +82,28 @@ header h1::before {
                 center / contain no-repeat;
 }
 
-#docs-more {
-    background: none;
-    border: none;
-    color: #b5e853;
-    font: inherit;
-    cursor: pointer;
-    padding: 4px 0;
-    text-align: right;
+header h2 {
+    color: var(--color-description);
+    line-height: 1.6;
+}
+
+/* ========================================
+   Matrix Effect
+   ======================================== */
+
+#matrix {
+    position: absolute;
+    inset: 0;
     width: 100%;
+    height: 100%;
+    opacity: 0.12;
+    pointer-events: none;
+    z-index: 0;
 }
 
-#docs-more:hover {
-    color: #ffffff;
-}
-
-#docs-list li[hidden],
-#docs-more[hidden] {
-    display: none;
-}
-
-.btn-support {
-    margin-left: 8px;
-}
-
-.btn-support:hover {
-    color: #b5e853;
-    border-color: #b5e853;
-}
+/* ========================================
+   Header Buttons
+   ======================================== */
 
 .btn-support {
     margin-left: 8px;
@@ -101,25 +113,15 @@ header h1::before {
     transition: color 0.2s ease, border-color 0.2s ease;
 }
 
+.btn-support:hover,
 #downloads .btn:hover {
-    color: #b5e853;
-    border-color: #b5e853;
+    color: var(--color-accent);
+    border-color: var(--color-accent);
 }
 
-#main_content h2 {
-    margin-top: 36px;
-    margin-bottom: 16px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid rgba(181, 232, 83, 0.15);
-}
-
-#main_content p {
-    line-height: 1.8;
-}
-
-#main_content li {
-    margin-bottom: 6px;
-}
+/* ========================================
+   Navigation
+   ======================================== */
 
 #navigation {
     display: flex;
@@ -130,94 +132,39 @@ header h1::before {
 }
 
 #navigation a {
-    color: #a8afbd;
+    color: var(--color-secondary);
     font-size: 14px;
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
 #navigation a:hover {
-    color: #b5e853;
+    color: var(--color-accent);
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-}
-
-#main_content .framework-preview {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    box-sizing: border-box;
-    margin: 32px auto;
-    border: 1px solid rgba(181, 232, 83, 0.15);
-    border-radius: 8px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-    transition: border-color 0.3s ease;
-}
-
-#main_content .framework-preview:hover {
-    border-color: rgba(181, 232, 83, 0.45);
-}
-
-@media (max-width: 600px) {
-    #main_content .framework-preview {
-        margin: 20px auto;
-        border-radius: 4px;
-    }
-}
-
-/* Text selection */
-
-::selection {
-    background: #b5e853;
-    color: #00061a;
-}
-
-/* Scrollbar — Chrome, Edge and Safari */
-
-::-webkit-scrollbar {
-    width: 8px;
-    height: 8px;
-}
-
-::-webkit-scrollbar-track {
-    background: #00061a;
-}
-
-::-webkit-scrollbar-thumb {
-    background: #30382a;
-    border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: #b5e853;
-}
-
-::-webkit-scrollbar-corner {
-    background: #00061a;
-}
-
-/* Scrollbar — Firefox */
-
-@supports not selector(::-webkit-scrollbar) {
-    * {
-        scrollbar-width: thin;
-        scrollbar-color: #30382a #00061a;
-    }
-}
+/* ========================================
+   Main Content
+   ======================================== */
 
 #main_content {
     min-width: 0;
     max-width: 100%;
     overflow-wrap: break-word;
+}
+
+#main_content h2 {
+    margin-top: 36px;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+#main_content p {
+    line-height: 1.8;
+}
+
+#main_content li {
+    margin-bottom: 6px;
 }
 
 #main_content pre {
@@ -230,4 +177,111 @@ html {
 #main_content img {
     max-width: 100%;
     height: auto;
+}
+
+/* ========================================
+   Framework Presentation
+   ======================================== */
+
+#main_content .framework-preview {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    margin: 32px auto;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px var(--color-shadow);
+    transition: border-color 0.3s ease;
+}
+
+#main_content .framework-preview:hover {
+    border-color: var(--color-border-hover);
+}
+
+/* ========================================
+   Documentation
+   ======================================== */
+
+#docs-more {
+    background: none;
+    border: none;
+    color: var(--color-accent);
+    font: inherit;
+    cursor: pointer;
+    padding: 4px 0;
+    text-align: right;
+    width: 100%;
+}
+
+#docs-more:hover {
+    color: var(--color-white);
+}
+
+#docs-list li[hidden],
+#docs-more[hidden] {
+    display: none;
+}
+
+/* ========================================
+   Text Selection
+   ======================================== */
+
+::selection {
+    background: var(--color-accent);
+    color: var(--color-background);
+}
+
+/* ========================================
+   Scrollbar
+   ======================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+    background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-muted);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-accent);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: 
+            var(--color-muted)
+            var(--color-background);
+    }
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+
+@media (max-width: 600px) {
+    #main_content .framework-preview {
+        margin: 20px auto;
+        border-radius: 4px;
+    }
+}
+
+/* ========================================
+   Accessibility
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }
