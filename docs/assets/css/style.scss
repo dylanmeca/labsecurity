@@ -323,3 +323,19 @@ header h2 {
 .error-page a:hover {
     color: var(--color-accent);
 }
+
+/* ========================================
+   GitHub Stars
+   ======================================== */
+
+.github-stars {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.github-stars img {
+    display: block;
+    height: 20px;
+    width: auto;
+}
