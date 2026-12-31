@@ -4,7 +4,9 @@ layout: default
 
 Labsecurity is a pentesting framework that brings together tools and allows users to create, manage, and run hacking scripts from a single platform, facilitating the automation of cybersecurity testing.
 
-![labsecurity](/presentation.png)
+<img src="presentation.png"
+     alt="Labsecurity Framework"
+     style="display: block; width: 100%; max-width: 750px; height: auto; margin: 0 auto;">
 
 ## Features
 - Modular and extensible architecture.
