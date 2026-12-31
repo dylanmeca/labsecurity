@@ -105,3 +105,18 @@ header h1::before {
     color: #b5e853;
     border-color: #b5e853;
 }
+
+#main_content h2 {
+    margin-top: 36px;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(181, 232, 83, 0.15);
+}
+
+#main_content p {
+    line-height: 1.8;
+}
+
+#main_content li {
+    margin-bottom: 6px;
+}
