@@ -88,6 +88,64 @@ header h2 {
 }
 
 /* ========================================
+   Header Brand
+   ======================================== */
+
+.header-brand {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: 12px;
+    row-gap: 4px;
+    align-items: center;
+    justify-items: start;
+    margin-bottom: 8px;
+}
+
+.header-brand::before {
+    content: "";
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    width: 48px;
+    height: 48px;
+    background: url("{{ '/assets/images/logo.png' | relative_url }}")
+                center / contain no-repeat;
+}
+
+.header-brand #a-title {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+    text-decoration: none;
+}
+
+.header-brand h1 {
+    font-size: 26px;
+    line-height: 1.15;
+    margin: 0;
+}
+
+.header-brand h1::before {
+    content: none;
+}
+
+/* ========================================
+   GitHub Stars
+   ======================================== */
+
+.github-stars {
+    grid-column: 2;
+    grid-row: 2;
+    display: inline-block;
+    margin: 0;
+}
+
+.github-stars img {
+    display: block;
+    height: 17px;
+    width: auto;
+}
+
+/* ========================================
    Matrix Effect
    ======================================== */
 
@@ -272,6 +330,10 @@ header h2 {
    ======================================== */
 
 @media (max-width: 600px) {
+    .header-brand h1 {
+        font-size: 22px;
+    }
+
     #main_content .framework-preview {
         margin: 20px auto;
         border-radius: 4px;
@@ -322,20 +384,4 @@ header h2 {
 
 .error-page a:hover {
     color: var(--color-accent);
-}
-
-/* ========================================
-   GitHub Stars
-   ======================================== */
-
-.github-stars {
-    display: inline-block;
-    vertical-align: middle;
-    margin-left: 8px;
-}
-
-.github-stars img {
-    display: block;
-    height: 20px;
-    width: auto;
 }
