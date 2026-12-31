@@ -20,12 +20,14 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-    const github = document.querySelector("#downloads .btn-github");
+    const title = document.querySelector("header #a-title");
 
-    if (!github) return;
+    if (!title || document.querySelector(".header-brand")) return;
+
+    const brand = document.createElement("div");
+    brand.className = "header-brand";
 
     const link = document.createElement("a");
-
     link.href = "{{ site.github.repository_url }}/stargazers";
     link.className = "github-stars";
 
@@ -35,6 +37,8 @@ document.addEventListener("DOMContentLoaded", () => {
     image.alt = "GitHub Stars";
 
     link.appendChild(image);
-    github.after(link);
+
+    title.before(brand);
+    brand.append(title, link);
 });
 </script>
